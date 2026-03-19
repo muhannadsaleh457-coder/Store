@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Store.Domain/Store.Domain.csproj" />
+    <Project Path="Store.Service.Abstraction/Store.Service.Abstraction.csproj" />
+    <Project Path="Store.Service/Store.Service.csproj" />
+  </Folder>
+  <Folder Name="/Infurstructure/">
+    <Project Path="Store.Persistence/Store.Persistence.csproj" />
+    <Project Path="Store.Presentaion/Store.Presentaion.csproj" />
+  </Folder>
+  <Project Path="Shared/Store.Shared.csproj" />
+  <Project Path="Store.Wep/Store.Wep.csproj" />
+</Solution>
